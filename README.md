@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AdThink Web
 
-## Getting Started
+โปรเจคเว็บไซต์ AdThink พัฒนาด้วย Vite + React + TypeScript
 
-First, run the development server:
+## เทคโนโลยีที่ใช้
+
+- **Vite** - Build tool และ dev server
+- **React 18** - UI library
+- **TypeScript** - Type safety
+- **React Router** - Client-side routing
+- **Tailwind CSS** - Utility-first CSS framework
+- **shadcn/ui** - Component library
+- **TanStack Query** - Data fetching และ caching
+
+## การติดตั้งและรัน
 
 ```bash
+# ติดตั้ง dependencies
+npm install
+
+# รัน development server (port 8080)
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build สำหรับ production
+npm run build
+
+# Preview production build
+npm run preview
+
+# Lint โค้ด
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## โครงสร้างโปรเจค
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+/
+├── src/
+│   ├── components/        # React components
+│   │   ├── ui/           # shadcn/ui components
+│   │   ├── Header.tsx    # Header navigation
+│   │   ├── Hero.tsx      # Hero section
+│   │   ├── ProductCategories.tsx
+│   │   ├── ProcessSteps.tsx
+│   │   ├── WhyChooseUs.tsx
+│   │   ├── Contact.tsx
+│   │   └── Footer.tsx
+│   ├── pages/            # Page components
+│   │   ├── Index.tsx     # หน้าแรก
+│   │   └── NotFound.tsx  # 404 page
+│   ├── hooks/            # Custom React hooks
+│   ├── lib/              # Utility functions
+│   ├── assets/           # Images และ static files
+│   ├── App.tsx           # Root component
+│   ├── main.tsx          # Entry point
+│   └── index.css         # Global styles
+├── public/               # Static assets
+└── vite.config.ts        # Vite configuration
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Components หลัก
 
-## Learn More
+- **Header** - Navigation bar พร้อม logo และเมนู
+- **Hero** - Hero section พร้อม background image
+- **ProductCategories** - แสดงหมวดหมู่สินค้า 4 ประเภท
+- **ProcessSteps** - แสดงขั้นตอนการทำงาน 4 ขั้นตอน
+- **WhyChooseUs** - Feature highlights
+- **Contact** - ข้อมูลติดต่อและ social media
+- **Footer** - Footer พร้อมข้อมูลติดต่อ
 
-To learn more about Next.js, take a look at the following resources:
+## Scripts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `npm run dev` - รัน dev server
+- `npm run build` - Build production
+- `npm run build:dev` - Build development mode
+- `npm run preview` - Preview production build
+- `npm run lint` - ตรวจสอบโค้ดด้วย ESLint
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Development
 
-## Deploy on Vercel
+Dev server จะรันที่ `http://localhost:8080`
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+โปรเจคใช้ path aliases:
+- `@/` → `src/`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+ตัวอย่าง:
+```typescript
+import { Button } from "@/components/ui/button"
+```

@@ -32,31 +32,76 @@
 
 **Content (Body):**
 ```html
-<h2>🔔 มีคำขอใบเสนอราคาใหม่</h2>
+**Content (Body):**
+```html
+<div style="font-family: system-ui, sans-serif, Arial; font-size: 12px">
+  <div>มีคำขอใบเสนอราคาใหม่จาก {{from_name}} กรุณาตรวจสอบและตอบกลับโดยเร็วที่สุด</div>
+  <div
+    style="
+      margin-top: 20px;
+      padding: 15px 0;
+      border-width: 1px 0;
+      border-style: dashed;
+      border-color: lightgrey;
+    "
+  >
+    <table role="presentation">
+      <tr>
+        <td style="vertical-align: top">
+          <div
+            style="
+              padding: 6px 10px;
+              margin: 0 10px;
+              background-color: aliceblue;
+              border-radius: 5px;
+              font-size: 26px;
+            "
+            role="img"
+          >
+            👤
+          </div>
+        </td>
+        <td style="vertical-align: top">
+          <div style="color: #2c3e50; font-size: 16px">
+            <strong>ข้อมูลผู้ติดต่อ</strong>
+          </div>
+          <div style="color: #666666; font-size: 14px; margin-top: 5px;">
+            <div>ชื่อ: {{from_name}}</div>
+            <div>เบอร์โทร: {{from_phone}}</div>
+            <div>อีเมล: {{from_email}}</div>
+          </div>
+          
+          <div style="color: #2c3e50; font-size: 16px; margin-top: 15px;">
+            <strong>ข้อมูลสินค้า</strong>
+          </div>
+          <div style="color: #666666; font-size: 14px; margin-top: 5px;">
+            <div>ประเภทสินค้า: {{product_types}}</div>
+            <div>ยี่ห้อ: {{brand}}</div>
+            <div>รุ่น: {{model}}</div>
+            <div>จำนวน: {{quantity}} เครื่อง</div>
+          </div>
 
-<h3>ข้อมูลผู้ติดต่อ:</h3>
-<ul>
-  <li><strong>ชื่อ:</strong> {{from_name}}</li>
-  <li><strong>เบอร์โทร:</strong> {{from_phone}}</li>
-  <li><strong>อีเมล:</strong> {{from_email}}</li>
-</ul>
+          <div style="color: #2c3e50; font-size: 16px; margin-top: 15px;">
+            <strong>รายละเอียดเพิ่มเติม</strong>
+          </div>
+          <div style="color: #666666; font-size: 14px; margin-top: 5px;">
+            {{details}}
+          </div>
 
-<h3>ข้อมูลสินค้า:</h3>
-<ul>
-  <li><strong>ประเภทสินค้า:</strong> {{product_types}}</li>
-  <li><strong>ยี่ห้อ:</strong> {{brand}}</li>
-  <li><strong>รุ่น:</strong> {{model}}</li>
-  <li><strong>จำนวน:</strong> {{quantity}} เครื่อง</li>
-</ul>
-
-<h3>รายละเอียดเพิ่มเติม:</h3>
-<p>{{details}}</p>
-
-<h3>ช่องทางติดต่อกลับ:</h3>
-<p>{{contact_method}}</p>
-
-<hr>
-<p><small>ส่งจากเว็บไซต์ AdThink - รับซื้อคอมพิวเตอร์มือสอง</small></p>
+          <div style="color: #2c3e50; font-size: 16px; margin-top: 15px;">
+            <strong>ช่องทางติดต่อกลับ</strong>
+          </div>
+          <div style="color: #666666; font-size: 14px; margin-top: 5px;">
+            {{contact_method}}
+          </div>
+        </td>
+      </tr>
+    </table>
+  </div>
+  <div style="margin-top: 15px; color: #999999; font-size: 11px;">
+    ส่งจากเว็บไซต์ AdThink - รับซื้อคอมพิวเตอร์มือสอง
+  </div>
+</div>```
 ```
 
 5. ตั้งค่า **To Email:**

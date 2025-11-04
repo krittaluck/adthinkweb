@@ -112,9 +112,11 @@ ${formData.details || "-"}
       // ไม่แสดง error ให้ user เพราะยังมี LINE เป็น fallback
     }
 
-    // เปิด LINE พร้อมข้อความ
-    const lineUrl = `https://line.me/R/oaMessage/@krit.park/?${encodeURIComponent(message)}`;
-    window.open(lineUrl, "_blank");
+    // เปิด LINE เฉพาะเมื่อผู้ใช้เลือกติดต่อผ่าน LINE
+    if (formData.contactMethod === "line") {
+      const lineUrl = `https://line.me/R/oaMessage/@krit.park/?${encodeURIComponent(message)}`;
+      window.open(lineUrl, "_blank");
+    }
 
     // แสดงข้อความสำเร็จ
     setSubmitted(true);

@@ -19,7 +19,7 @@ const Contact = () => {
             ติดต่อเรา
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            พร้อมให้บริการและตอบคำถามทุกข้อสงสัย
+            ช่องทางติดต่อและสอบถามเพิ่มเติม
           </p>
         </div>
 
@@ -106,7 +106,7 @@ const Contact = () => {
                     onClick={() => window.location.href = 'tel:0859187881'}
                   >
                     <Phone className="mr-2 h-5 w-5" />
-                    โทรเลย
+                    โทรสอบถาม
                   </Button>
                 </div>
               </div>
@@ -115,9 +115,9 @@ const Contact = () => {
             {/* Bottom Note */}
             <div className="text-center p-6 bg-muted/50 rounded-xl">
               <p className="text-muted-foreground">
-                <strong className="text-foreground">หมายเหตุ:</strong> บริการรับซื้อคอมพิวเตอร์มือสอง สำหรับบริษัท องค์กร โรงเรียน และบุคคลทั่วไป
+                <strong className="text-foreground">กลุ่มลูกค้า:</strong> บริษัท องค์กรธุรกิจ สถาบันการศึกษา หน่วยงานภาครัฐและเอกชน
                 <br />
-                รับซื้อจำนวนมาก ราคาพิเศษ
+                สำหรับการซื้อจำนวนมาก ติดต่อเพื่อขอราคาพิเศษ
               </p>
             </div>
           </Card>

@@ -6,11 +6,13 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
-import { Phone, MessageCircle } from "lucide-react";
+import { Phone, MessageCircle, FileText } from "lucide-react";
 import heroImage from "@/assets/hero-computers.jpg";
+import QuoteRequest from "@/components/QuoteRequest";
 
 const Hero = () => {
   const [showLineDialog, setShowLineDialog] = useState(false);
+  const [showQuoteDialog, setShowQuoteDialog] = useState(false);
   return (
     <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
       {/* Background with overlay */}
@@ -27,20 +29,28 @@ const Hero = () => {
       <div className="container relative z-10 px-4 py-20">
         <div className="max-w-4xl mx-auto text-center animate-fade-in">
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-6 leading-tight">
-            รับซื้อคอมพิวเตอร์มือสอง
+            บริการรับซื้ออุปกรณ์คอมพิวเตอร์
             <br />
             <span className="bg-gradient-to-r from-secondary via-secondary to-accent bg-clip-text text-transparent">
-              ให้ราคาสูงสุด
+              สำหรับองค์กรและธุรกิจ
             </span>
           </h1>
-          
+
           <p className="text-xl md:text-2xl text-primary-foreground/90 mb-12 leading-relaxed">
-            รับซื้อคอมพิวเตอร์ โน๊ตบุค จอมอนิเตอร์ และอุปกรณ์ไอที
+            รับซื้อเซิร์ฟเวอร์ คอมพิวเตอร์ โน๊ตบุ๊ค และอุปกรณ์ไอทีองค์กร
             <br />
-            บริการรวดเร็ว ให้ราคายุติธรรม พร้อมรับถึงที่
+            ประเมินราคายุติธรรม ดำเนินการรวดเร็ว บริการรับถึงสถานที่
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <Button
+              size="lg"
+              onClick={() => setShowQuoteDialog(true)}
+              className="text-lg px-8 py-6 bg-accent hover:bg-accent/90 text-accent-foreground shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+            >
+              <FileText className="mr-2 h-5 w-5" />
+              ขอใบเสนอราคา
+            </Button>
             <Button
               size="lg"
               onClick={() => setShowLineDialog(true)}
@@ -56,7 +66,7 @@ const Hero = () => {
               onClick={() => window.location.href = 'tel:0859187881'}
             >
               <Phone className="mr-2 h-5 w-5" />
-              โทรเลย 085 918 7881
+              โทรสอบถาม 085 918 7881
             </Button>
           </div>
         </div>
@@ -92,6 +102,9 @@ const Hero = () => {
           </div>
         </DialogContent>
       </Dialog>
+
+      {/* Quote Request Dialog */}
+      <QuoteRequest open={showQuoteDialog} onOpenChange={setShowQuoteDialog} />
     </section>
   );
 };

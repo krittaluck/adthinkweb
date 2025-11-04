@@ -3,23 +3,23 @@ import { MessageSquare, ClipboardCheck, Calendar, Banknote } from "lucide-react"
 const steps = [
   {
     icon: MessageSquare,
-    title: "1. ติดต่อเรา",
-    description: "แจ้งรายละเอียดสินค้าที่ต้องการขาย ผ่าน LINE หรือโทรศัพท์",
+    title: "1. ติดต่อสอบถาม",
+    description: "แจ้งรายละเอียดอุปกรณ์ที่ต้องการขายผ่าน LINE หรือโทรศัพท์",
   },
   {
     icon: ClipboardCheck,
     title: "2. ประเมินราคา",
-    description: "ทีมงานจะประเมินราคาและแจ้งกลับอย่างรวดเร็ว",
+    description: "ทีมงานประเมินราคาตามสภาพและแจ้งกลับอย่างรวดเร็ว",
   },
   {
     icon: Calendar,
-    title: "3. นัดหมาย",
-    description: "ถ้าตกลงราคา เรานัดวันเวลาไปรับสินค้าถึงที่",
+    title: "3. นัดหมายรับสินค้า",
+    description: "หากตกลงราคา นัดวันเวลารับสินค้าถึงสถานที่",
   },
   {
     icon: Banknote,
-    title: "4. รับเงินสด",
-    description: "ตรวจสอบสินค้าและจ่ายเงินสดทันที",
+    title: "4. ชำระเงิน",
+    description: "ตรวจสอบอุปกรณ์และชำระเงินทันที",
   },
 ];
 
@@ -29,10 +29,10 @@ const ProcessSteps = () => {
       <div className="container px-4">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-            ขั้นตอนการขาย
+            ขั้นตอนการให้บริการ
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            ง่ายๆ เพียง 4 ขั้นตอน รวดเร็วไม่ยุ่งยาก
+            กระบวนการที่ชัดเจน โปร่งใส เพียง 4 ขั้นตอน
           </p>
         </div>
 

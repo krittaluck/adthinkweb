@@ -12,7 +12,7 @@ import { Phone, Mail, MessageCircle, MapPin, Clock } from "lucide-react";
 const Contact = () => {
   const [showLineDialog, setShowLineDialog] = useState(false);
   return (
-    <section className="py-20 bg-gradient-to-b from-muted/30 to-background">
+    <section id="contact" className="py-20 bg-gradient-to-b from-muted/30 to-background">
       <div className="container px-4">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">

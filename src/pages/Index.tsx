@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import RentalSection from "@/components/RentalSection";
 import ProductCategories from "@/components/ProductCategories";
 import TrustBadges from "@/components/TrustBadges";
 import ProcessSteps from "@/components/ProcessSteps";
@@ -13,6 +14,7 @@ const Index = () => {
       <Header />
       <main className="pt-20">
         <Hero />
+        <RentalSection />
         <ProductCategories />
         <TrustBadges />
         <ProcessSteps />
